@@ -18,7 +18,7 @@ A top-like terminal UI for monitoring stock and cryptocurrency prices in real-ti
 - **Portfolio Tracking**: Monitor your holdings with P/L calculations
 - **Search & Filter**: Case-insensitive search across symbols and names
 - **Price Alerts**: Desktop notifications when prices cross configured thresholds
-- **Export/Import**: Save and load watchlists as JSON or CSV
+- **Export**: Press `e` to save the watchlist as JSON; batch mode prints a table, or JSON or CSV with `--format`
 - **Multi-Currency**: Display prices in any currency with live conversion rates
 - **Multiple Sort Options**: Sort by symbol, price, change, volume, market cap
 - **Batch Mode**: Non-interactive output for scripting (like `top -b`)
@@ -73,7 +73,7 @@ Download pre-built binaries from the [Releases](https://github.com/somethingwith
 Available platforms:
 - Linux (x86_64, aarch64, musl)
 - macOS (Intel, Apple Silicon)
-- Windows (x86_64, aarch64)
+- Windows (x86_64)
 
 ### From Source
 
